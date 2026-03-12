@@ -1,0 +1,34 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDEs
+.idea/
+.vscode/
+
+# Virtual Environments
+venv/
+env/
+ENV/
+
+# System Files
+.DS_Store
+Thumbs.db
+~$*
+
+# Logs
+*.log
+app.log
+
+# Config files with secrets
+src/config/config.ini
+
+# Output / Model files
+*.pkl
+!src/model/gbr_model.pkl
+*.model
+
+# Ignore SQLite databases if they appear locally
+*.sqlite3
+*.db
